@@ -1,0 +1,22 @@
+input {
+    margin: 20px;
+    padding: 5px;
+    border: 2px solid red;
+    font-family: Arial;
+    font-size: 16px;
+}
+
+button {
+    margin: 10px;
+    padding: 5px;
+    border: none;
+    background-color: #c25757;
+    font-family: Arial;
+    font-size: 16px;
+}
+
+#result {
+    margin-left: 10px;
+    margin-right: 1400px;
+    background-color: #c25757;
+}
